@@ -1,0 +1,15 @@
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\bin\Debug\net8.0\Jogo da forca.exe
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\bin\Debug\net8.0\Jogo da forca.deps.json
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\bin\Debug\net8.0\Jogo da forca.runtimeconfig.json
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\bin\Debug\net8.0\Jogo da forca.dll
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\bin\Debug\net8.0\Jogo da forca.pdb
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.AssemblyInfoInputs.cache
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.AssemblyInfo.cs
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.csproj.CoreCompileInputs.cache
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.sourcelink.json
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.dll
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\refint\Jogo da forca.dll
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.pdb
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\Jogo da forca.genruntimeconfig.cache
+C:\Users\aluno\Desktop\Meus-projetos\Jogo da forca\obj\Debug\net8.0\ref\Jogo da forca.dll
